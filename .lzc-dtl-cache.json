@@ -1,0 +1,30 @@
+{
+  "name": "极简朋友圈",
+  "package": "xyz.mxue.moments",
+  "description": "极简朋友圈",
+  "homepage": "https://github.com/kingwrcy/moments",
+  "author": "kingwrcy",
+  "app_features": [],
+  "subdomain": "moments",
+  "version": "0.0.1",
+  "iconPath": "favicon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "moments_3000_3000": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_kingwrcy_moments_latest": {
+    "originalImage": "kingwrcy/moments:latest",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/kingwrcy/moments:d9d46b5eec95577c",
+    "timestamp": "2025-03-16T14:13:21.875Z"
+  },
+  "moments_volume_/app/data_action": "emptyDir",
+  "moments_volume_/app/data_location": "app_data"
+}

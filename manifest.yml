@@ -1,0 +1,24 @@
+lzc-sdk-version: "0.1"
+name: 极简朋友圈
+package: xyz.mxue.moments
+version: 0.0.1
+description: 极简朋友圈
+homepage: https://github.com/kingwrcy/moments
+author: kingwrcy
+application:
+  subdomain: moments
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://moments.xyz.mxue.moments.lzcapp:3000/
+services:
+  moments:
+    image: registry.lazycat.cloud/mxuexxmy/kingwrcy/moments:d9d46b5eec95577c
+    environment:
+      - PORT=3000
+      - JWT_KEY=lazycatcloud.cloudlaztcat
+    binds:
+      - /lzcapp/var/data:/app/data

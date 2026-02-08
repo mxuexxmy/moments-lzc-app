@@ -1,0 +1,11 @@
+services:
+  moments:
+    image: kingwrcy/moments:latest
+    container_name: moments
+    environment:
+      PORT: 3000
+      JWT_KEY: lazycatcloud.cloudlaztcat
+    ports:
+      - 3000:3000
+    volumes:
+      - /var/moments:/app/data
